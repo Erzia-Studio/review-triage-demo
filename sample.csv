@@ -1,0 +1,9 @@
+app_id,review_id,updated_at,rating,version,change,issue
+demo.reader,1,2026-12-18T13:00:00Z,4,2.1,new,login
+demo.reader,1,2026-12-19T13:00:00Z,1,2.2,edited,login
+demo.reader,2,2026-12-18T14:00:00Z,2,2.2,new,login
+demo.reader,3,2026-12-18T15:00:00Z,1,,new,crash
+demo.reader,4,2026-12-19T16:00:00Z,5,2.2,edited,crash
+demo.reader,4,2026-12-18T16:00:00Z,1,2.2,new,crash
+demo.notes,1,2026-12-19T17:00:00Z,2,1.1,new,sync
+demo.reader,5,2026-12-19T18:00:00Z,3,2.2,new,sync
